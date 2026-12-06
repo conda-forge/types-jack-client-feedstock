@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.5.10.20261122"
+  version: "0.5.10.20261205"
 
 package:
   name: types-jack-client
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/t/types-jack-client/types_jack_client-${{ version }}.tar.gz
-  sha256: c63b69b943c8d07bece271cc6d8cb8277755ebfcee4a63c9c994100886f5662a
+  sha256: 5a5453d30e0bf55f053a6e28050407f5c3d6321419b64ffe1c84db7da2cbb80f
 
 build:
   number: 0
